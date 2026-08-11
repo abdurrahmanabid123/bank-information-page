@@ -1,0 +1,6 @@
+{
+  "name": "Bank Information",
+  "description": "A high-fidelity client bank information cards portal with interactive click-to-copy utility and highly-polished custom styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
